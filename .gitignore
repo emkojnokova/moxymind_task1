@@ -2,3 +2,5 @@
 /.venv
 /results
 /venv
+.DS_Store
+**/.DS_Store
